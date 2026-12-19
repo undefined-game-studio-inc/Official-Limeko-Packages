@@ -1,0 +1,5 @@
+{
+  "my-package": {
+    "remote": "https://raw.githubusercontent.com/my-name/my-repo/HEAD/limeko-package.json"
+  }
+}
