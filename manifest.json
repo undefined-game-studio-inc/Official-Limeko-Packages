@@ -1,5 +1,12 @@
 {
   "my-package": {
-    "remote": "https://raw.githubusercontent.com/my-name/my-repo/HEAD/limeko-package.json"
+    "type": "github"
+    "repo": "my-name/my-repo"
+  },
+
+  "my-other-package": {
+    "type": "gitea"
+    "host": "git.example.com"
+    "repo": "my-name/my-repo"
   }
 }
