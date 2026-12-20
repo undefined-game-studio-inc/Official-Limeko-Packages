@@ -1,12 +1,14 @@
 {
-  "my-package": {
-    "type": "github"
-    "repo": "my-name/my-repo"
-  },
-
-  "my-other-package": {
-    "type": "gitea"
-    "host": "git.example.com"
-    "repo": "my-name/my-repo"
+  "schemaVersion": 1,
+  "packages": {
+    "my-package": {
+      "type": "github",
+      "repo": "my-name/my-repo"
+    },
+    "my-other-package": {
+      "type": "gitea",
+      "host": "git.example.com",
+      "repo": "my-name/my-repo"
+    }
   }
 }
