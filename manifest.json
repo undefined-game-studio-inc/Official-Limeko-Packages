@@ -3,12 +3,14 @@
   "packages": {
     "my-package": {
       "type": "github",
-      "repo": "my-name/my-repo"
+      "repo": "my-name/my-repo",
+      "ref": "stable"
     },
     "my-other-package": {
       "type": "gitea",
       "host": "git.example.com",
-      "repo": "my-name/my-repo"
+      "repo": "my-name/my-repo",
+      "ref": "active-release"
     }
   }
 }
